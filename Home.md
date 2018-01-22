@@ -23,6 +23,8 @@ Make sure you are in your python environment (e.g., venv) and run this command.
 ```
 pip install -r requirements.txt
 ```
+## 3. If using google sheets
+
 
 ## 3. Obtain an API token
 The process will involve using the Nuxeo API to import metadata in tab-delimited spreadsheet format. Access through the Nuxeo API is supported through basic and token authentication, as described at [UCLDC Documentation](https://registry.cdlib.org/documentation/docs/technical/nuxeo-api/#token-authentication).
