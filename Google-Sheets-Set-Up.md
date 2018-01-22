@@ -26,4 +26,4 @@
 
 1. In the file find the client_email line, copy the email address
 
-1. Share the spreadsheet where you want the data dumped to. This can be a new spreadsheet.
+1. In Google Drive, share the spreadsheet or folder you want to use with nuxeo_spreadsheets.
