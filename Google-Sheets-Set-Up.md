@@ -26,4 +26,4 @@
 
 1. In the file find the client_email line, copy the email address
 
-1. In Google Drive, share the spreadsheet or folder you want to use with nuxeo_spreadsheets.
+1. In Google Drive, share the spreadsheet or folder you want to use with nuxeo_spreadsheets with the email address in step above.
