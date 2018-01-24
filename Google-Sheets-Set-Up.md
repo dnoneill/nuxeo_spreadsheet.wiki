@@ -1,4 +1,4 @@
-1. Next Steps: only if using Google Sheets
+Only if using Google Sheets for import or export
 
 1. Go to https://console.developers.google.com/
 
