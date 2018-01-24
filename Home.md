@@ -23,7 +23,7 @@ Make sure you are in your python environment (e.g., venv) and run this command.
 ```
 pip install -r requirements.txt
 ```
-## 3. If using google sheets
+## 3. If using Google Sheets for export or ingest; Else go to step 4
 Follow the instructions in the link below.
 [Google-Sheets-Set-Up](https://github.com/dnoneill/nuxeo_spreadsheet/wiki/Google-Sheets-Set-Up)
 
