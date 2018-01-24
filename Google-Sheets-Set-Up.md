@@ -20,7 +20,7 @@ Only if using Google Sheets for import or export
 
 1. Make sure key type is JSON
 
-1. Move the json file to nuxeo_spreadsheet folder. Rename the automatically file to "client_secret.json"
+1. Move the json file to nuxeo_spreadsheet folder. Rename the file to "client_secret.json"
 
 1. Open the client_secret.json
 
