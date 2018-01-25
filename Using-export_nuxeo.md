@@ -1,5 +1,7 @@
 This script gets all metadata from Nuxeo. It requires the prerequisite instructions from nuxeo_spreadsheet to be followed: https://github.com/ucldc/nuxeo_spreadsheet/wiki. If writing to a Google sheet, make sure to follow step 3.
 
+This script will get rid of any existing sheet tabs in the spreadsheet.
+
 1. run script
 
         $ python nuxeo_get_metadata.py
