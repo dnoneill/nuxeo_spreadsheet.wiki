@@ -17,10 +17,19 @@ If you've installed `miniconda` in Windows, here's a walkthrough of steps to est
 * Go to your home directory, e.g. `cd C:\Users\yourname\`
 * Establish the new python environment. In this example, "venv" is the name we're using to name the environment: `conda create -n venv python`
 * Activate that new python environment: `activate venv`
- 
-## 2. Install requirements
-Make sure you are in your python environment (e.g., venv) and run this command.
+
+## 2. Install `nuxeo_spreadsheet`
+In your python environment (e.g., venv), install `nuxeo_spreadsheet` from https://github.com/ucldc/nuxeo_spreadsheet -- either by downloading the `zip` file or checking out the repository with [`git`](https://git-scm.com/downloads). For Windows users, this will install the `nuxeo_spreadsheet` package in your home directory (e.g., C:\Users\yourname\nuxeo_spreadsheet).
+
 ```
+git clone https://github.com/ucldc/nuxeo_spreadsheet.git
+```
+If you ever need to grab the most current version of the code, use `git pull origin master`
+
+## 3. Install requirements
+Make sure you are in your python environment (e.g., venv) and go into the nuxeo_spreadsheet directory.
+```
+cd nuxeo_spreadsheet
 pip install -r requirements.txt
 ```
 ## 3. If using Google Sheets for export or ingest; Else go to step 4
@@ -34,6 +43,7 @@ For token authentication, you can [use a bash script to get a token](https://gis
 
 
 ## 5. Set up `~/.pynuxrc` with API token
+Go back to the home directory `cd C:\Users\yourname\`
 Create a configuration file named `.pynuxrc` (no filename extension), with the API token; use a text editor, etc. to create the configuration file. You can use the ["Auth Token" example file](https://gist.github.com/tingletech/011059ca25d72104633d#file-cdl_nuxeo_config-md) as a template. The only thing you'll need to add is the API token, replacing the value `xxx` with the token.
 
 Save the `.pynuxrc` configuration file to the home directory on your workstation (e.g. in Windows, at C:\Users\yourname\).
@@ -46,11 +56,3 @@ In your python environment (e.g., venv), run this command to confirm the connect
 d0ba6352-44c6-4f25-b9f9-667131d3eaf2	/asset-library
 992f30c0-318c-457c-a04a-921222c8ba89	/default-domain
 ```
-
-## 7. Install `nuxeo_spreadsheet`
-In your python environment (e.g., venv), install `nuxeo_spreadsheet` from https://github.com/ucldc/nuxeo_spreadsheet -- either by downloading the `zip` file or checking out the repository with [`git`](https://git-scm.com/downloads). For Windows users, this will install the `nuxeo_spreadsheet` package in your home directory (e.g., C:\Users\yourname\nuxeo_spreadsheet).
-
-```
-git clone https://github.com/ucldc/nuxeo_spreadsheet.git
-```
-If you ever need to grab the most current version of the code, use `git pull origin master`
